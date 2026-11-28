@@ -119,7 +119,7 @@
               "action": {
                 "type": "launch_app",
                 "params": {
-                  "command": "steam"
+                  "command": "/run/current-system/sw/bin/punktfunk launch WINBLOWS"
                 }
               }
             },
@@ -480,16 +480,66 @@
           "id": "6c082db2",
           "keys": {
             "1": {
-              "label": "",
-              "icon": "",
-              "bg_color": "#101020",
+              "label": "Smitty",
+              "icon": "/home/don/BlackDon/logos/Firebot-app-icon-optimized-17dd9cf9-c635-4f27-8326-1ffcef47a53a-4041994069.png",
+              "bg_color": "#000000",
               "text_color": "#ffffff",
               "action": {
-                "type": "none",
-                "params": {}
+                "type": "run_command",
+                "params": {
+                  "command": "/home/don/.local/bin/firebot-event \"Viewer Arrived - smittty\""
+                }
               }
             },
             "15": {
+              "label": "Keybinds",
+              "icon": "/home/don/BlackDon/logos/Firebot-app-icon-optimized-17dd9cf9-c635-4f27-8326-1ffcef47a53a-4041994069.png",
+              "bg_color": "#101020",
+              "text_color": "#ffffff",
+              "action": {
+                "type": "run_command",
+                "params": {
+                  "command": "/home/don/.local/bin/firebot-command keybinds"
+                }
+              }
+            },
+            "2": {
+              "label": "ThatBoy",
+              "icon": "/home/don/BlackDon/logos/Firebot-app-icon-optimized-17dd9cf9-c635-4f27-8326-1ffcef47a53a-4041994069.png",
+              "bg_color": "#000000",
+              "text_color": "#ffffff",
+              "action": {
+                "type": "run_command",
+                "params": {
+                  "command": "/home/don/.local/bin/firebot-event \"Viewer Arrived - thatboy\""
+                }
+              }
+            },
+            "3": {
+              "label": "KCB",
+              "icon": "/home/don/BlackDon/logos/Firebot-app-icon-optimized-17dd9cf9-c635-4f27-8326-1ffcef47a53a-4041994069.png",
+              "bg_color": "#000000",
+              "text_color": "#ffffff",
+              "action": {
+                "type": "run_command",
+                "params": {
+                  "command": "/home/don/.local/bin/firebot-event \"Viewer Arrived KCB\""
+                }
+              }
+            },
+            "4": {
+              "label": "Dex",
+              "icon": "/home/don/BlackDon/logos/Firebot-app-icon-optimized-17dd9cf9-c635-4f27-8326-1ffcef47a53a-4041994069.png",
+              "bg_color": "#000000",
+              "text_color": "#ffffff",
+              "action": {
+                "type": "run_command",
+                "params": {
+                  "command": "/home/don/.local/bin/firebot-event \"Viewer Arrived - Dex\""
+                }
+              }
+            },
+            "5": {
               "label": "",
               "icon": "lib:prev_page",
               "bg_color": "#101020",
@@ -501,47 +551,79 @@
                 }
               }
             },
-            "2": {
-              "label": "",
-              "icon": "",
-              "bg_color": "#101020",
-              "text_color": "#ffffff",
-              "action": {
-                "type": "none",
-                "params": {}
-              }
-            },
-            "3": {
-              "label": "",
-              "icon": "",
-              "bg_color": "#101020",
-              "text_color": "#ffffff",
-              "action": {
-                "type": "none",
-                "params": {}
-              }
-            },
-            "4": {
-              "label": "",
-              "icon": "",
-              "bg_color": "#101020",
-              "text_color": "#ffffff",
-              "action": {
-                "type": "none",
-                "params": {}
-              }
-            },
-            "5": {
-              "label": "",
-              "icon": "",
-              "bg_color": "#101020",
-              "text_color": "#ffffff",
-              "action": {
-                "type": "none",
-                "params": {}
-              }
-            },
             "6": {
+              "label": "Tree",
+              "icon": "/home/don/BlackDon/logos/Firebot-app-icon-optimized-17dd9cf9-c635-4f27-8326-1ffcef47a53a-4041994069.png",
+              "bg_color": "#000000",
+              "text_color": "#ffffff",
+              "action": {
+                "type": "run_command",
+                "params": {
+                  "command": "/home/don/.local/bin/firebot-event \"Viewer Arrived - AverageTree\""
+                }
+              }
+            },
+            "7": {
+              "label": "LGL",
+              "icon": "/home/don/BlackDon/logos/Firebot-app-icon-optimized-17dd9cf9-c635-4f27-8326-1ffcef47a53a-4041994069.png",
+              "bg_color": "#000000",
+              "text_color": "#ffffff",
+              "action": {
+                "type": "run_command",
+                "params": {
+                  "command": "/home/don/.local/bin/firebot-event \"Viewer Arrived - LGL\""
+                }
+              }
+            },
+            "8": {
+              "label": "Finley",
+              "icon": "/home/don/BlackDon/logos/Firebot-app-icon-optimized-17dd9cf9-c635-4f27-8326-1ffcef47a53a-4041994069.png",
+              "bg_color": "#000000",
+              "text_color": "#ffffff",
+              "action": {
+                "type": "run_command",
+                "params": {
+                  "command": "/home/don/.local/bin/firebot-event \"Viewer Arrived - finleyardov\""
+                }
+              }
+            },
+            "9": {
+              "label": "Defiant",
+              "icon": "/home/don/BlackDon/logos/Firebot-app-icon-optimized-17dd9cf9-c635-4f27-8326-1ffcef47a53a-4041994069.png",
+              "bg_color": "#000000",
+              "text_color": "#ffffff",
+              "action": {
+                "type": "run_command",
+                "params": {
+                  "command": "/home/don/.local/bin/firebot-event \"Viewer Arrived - d3fyant\""
+                }
+              }
+            },
+            "10": {
+              "label": "Tylor",
+              "icon": "/home/don/BlackDon/logos/Firebot-app-icon-optimized-17dd9cf9-c635-4f27-8326-1ffcef47a53a-4041994069.png",
+              "bg_color": "#000000",
+              "text_color": "#ffffff",
+              "action": {
+                "type": "run_command",
+                "params": {
+                  "command": "/home/don/.local/bin/firebot-event \"Viewer Arrived - Tylor\""
+                }
+              }
+            },
+            "11": {
+              "label": "Yuki",
+              "icon": "/home/don/BlackDon/logos/Firebot-app-icon-optimized-17dd9cf9-c635-4f27-8326-1ffcef47a53a-4041994069.png",
+              "bg_color": "#000000",
+              "text_color": "#ffffff",
+              "action": {
+                "type": "run_command",
+                "params": {
+                  "command": "/home/don/.local/bin/firebot-event \"Viewer Arrived - Yuki\""
+                }
+              }
+            },
+            "12": {
               "label": "Zoom",
               "icon": "/home/don/BlackDon/logos/Firebot-app-icon-optimized-17dd9cf9-c635-4f27-8326-1ffcef47a53a-4041994069.png",
               "bg_color": "#101020",
@@ -553,19 +635,7 @@
                 }
               }
             },
-            "7": {
-              "label": "StoryTime",
-              "icon": "/home/don/BlackDon/logos/Firebot-app-icon-optimized-17dd9cf9-c635-4f27-8326-1ffcef47a53a-4041994069.png",
-              "bg_color": "#101020",
-              "text_color": "#ffffff",
-              "action": {
-                "type": "run_command",
-                "params": {
-                  "command": "/home/don/.local/bin/firebot-command storytime"
-                }
-              }
-            },
-            "8": {
+            "13": {
               "label": "DonEffect",
               "icon": "/home/don/BlackDon/logos/Firebot-app-icon-optimized-17dd9cf9-c635-4f27-8326-1ffcef47a53a-4041994069.png",
               "bg_color": "#101020",
@@ -577,7 +647,7 @@
                 }
               }
             },
-            "9": {
+            "14": {
               "label": "Kwin",
               "icon": "/home/don/BlackDon/logos/Firebot-app-icon-optimized-17dd9cf9-c635-4f27-8326-1ffcef47a53a-4041994069.png",
               "bg_color": "#101020",
@@ -586,18 +656,6 @@
                 "type": "run_command",
                 "params": {
                   "command": "/home/don/.local/bin/firebot-command kwin"
-                }
-              }
-            },
-            "10": {
-              "label": "Keybinds",
-              "icon": "/home/don/BlackDon/logos/Firebot-app-icon-optimized-17dd9cf9-c635-4f27-8326-1ffcef47a53a-4041994069.png",
-              "bg_color": "#101020",
-              "text_color": "#ffffff",
-              "action": {
-                "type": "run_command",
-                "params": {
-                  "command": "/home/don/.local/bin/firebot-command keybinds"
                 }
               }
             }

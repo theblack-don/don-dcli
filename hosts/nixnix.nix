@@ -119,6 +119,9 @@ in
         services.udev.packages = [
           (pkgs.writeTextDir "etc/udev/rules.d/70-fifine-deck.rules"
             "SUBSYSTEM==\"usb\", ATTR{idVendor}==\"3142\", MODE=\"0660\", GROUP=\"users\", TAG+=\"uaccess\"\nKERNEL==\"hidraw*\", ATTRS{idVendor}==\"3142\", MODE=\"0660\", GROUP=\"users\", TAG+=\"uaccess\"\n")
+          # GameSir Tarantula Pro vendor HID interface; hidraw is root-only otherwise.
+          (pkgs.writeTextDir "etc/udev/rules.d/70-gyro4u.rules"
+            "SUBSYSTEM==\"hidraw\", ATTRS{idVendor}==\"3537\", ATTRS{idProduct}==\"103e\", MODE=\"0664\", GROUP=\"input\", TAG+=\"uaccess\"\n")
         ];
         # Controller configs
         hardware.steam-hardware.enable = true;

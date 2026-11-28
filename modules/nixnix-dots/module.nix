@@ -40,32 +40,6 @@
     # Nemo bookmarks only; preferences live in dconf.
     { source = "dotfiles/gtk-3.0/bookmarks"; target = "~/.config/gtk-3.0/bookmarks"; }
 
-    # Firebot: static config only. auth-twitch.json, integrations.json,
-    # db/, logs/, backups/, clips/ and caches stay live.
-    { source = "dotfiles/Firebot/v5/global-settings.json"; target = "~/.config/Firebot/v5/global-settings.json"; }
-    { source = "dotfiles/Firebot/v5/profiles/Main/settings.json"; target = "~/.config/Firebot/v5/profiles/Main/settings.json"; }
-    { source = "dotfiles/Firebot/v5/profiles/Main/channel-rewards.json"; target = "~/.config/Firebot/v5/profiles/Main/channel-rewards.json"; }
-    { source = "dotfiles/Firebot/v5/profiles/Main/custom-quick-actions.json"; target = "~/.config/Firebot/v5/profiles/Main/custom-quick-actions.json"; }
-    { source = "dotfiles/Firebot/v5/profiles/Main/games.json"; target = "~/.config/Firebot/v5/profiles/Main/games.json"; }
-    { source = "dotfiles/Firebot/v5/profiles/Main/hotkeys.json"; target = "~/.config/Firebot/v5/profiles/Main/hotkeys.json"; }
-    { source = "dotfiles/Firebot/v5/profiles/Main/notifications.json"; target = "~/.config/Firebot/v5/profiles/Main/notifications.json"; }
-    { source = "dotfiles/Firebot/v5/profiles/Main/overlay-widgets.json"; target = "~/.config/Firebot/v5/profiles/Main/overlay-widgets.json"; }
-    { source = "dotfiles/Firebot/v5/profiles/Main/power-ups.json"; target = "~/.config/Firebot/v5/profiles/Main/power-ups.json"; }
-    { source = "dotfiles/Firebot/v5/profiles/Main/ranks.json"; target = "~/.config/Firebot/v5/profiles/Main/ranks.json"; }
-    { source = "dotfiles/Firebot/v5/profiles/Main/scheduled-tasks.json"; target = "~/.config/Firebot/v5/profiles/Main/scheduled-tasks.json"; }
-    { source = "dotfiles/Firebot/v5/profiles/Main/sort-tags.json"; target = "~/.config/Firebot/v5/profiles/Main/sort-tags.json"; }
-    { source = "dotfiles/Firebot/v5/profiles/Main/startup-scripts-config.json"; target = "~/.config/Firebot/v5/profiles/Main/startup-scripts-config.json"; }
-    { source = "dotfiles/Firebot/v5/profiles/Main/timers.json"; target = "~/.config/Firebot/v5/profiles/Main/timers.json"; }
-    { source = "dotfiles/Firebot/v5/profiles/Main/variable-macros.json"; target = "~/.config/Firebot/v5/profiles/Main/variable-macros.json"; }
-    { source = "dotfiles/Firebot/v5/profiles/Main/webhooks.json"; target = "~/.config/Firebot/v5/profiles/Main/webhooks.json"; }
-    { source = "dotfiles/Firebot/v5/profiles/Main/chat"; target = "~/.config/Firebot/v5/profiles/Main/chat"; }
-    { source = "dotfiles/Firebot/v5/profiles/Main/counters"; target = "~/.config/Firebot/v5/profiles/Main/counters"; }
-    { source = "dotfiles/Firebot/v5/profiles/Main/currency"; target = "~/.config/Firebot/v5/profiles/Main/currency"; }
-    { source = "dotfiles/Firebot/v5/profiles/Main/effects"; target = "~/.config/Firebot/v5/profiles/Main/effects"; }
-    { source = "dotfiles/Firebot/v5/profiles/Main/events"; target = "~/.config/Firebot/v5/profiles/Main/events"; }
-    { source = "dotfiles/Firebot/v5/profiles/Main/roles"; target = "~/.config/Firebot/v5/profiles/Main/roles"; }
-    { source = "dotfiles/Firebot/v5/profiles/Main/scripts"; target = "~/.config/Firebot/v5/profiles/Main/scripts"; }
-
     # OBS: static profile files only. service.json, scenes, plugin_config,
     # logs and profiler data stay live.
     { source = "dotfiles/obs-studio/user.ini"; target = "~/.config/obs-studio/user.ini"; }

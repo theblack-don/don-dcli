@@ -10,18 +10,6 @@
 *.backup.*
 *~
 
-# Firebot
-Firebot/v5/profiles/*/auth-twitch.json
-Firebot/v5/profiles/*/integrations.json
-Firebot/v5/profiles/*/db/
-Firebot/v5/profiles/*/*.db
-Firebot/v5/profiles/*/custom-variable-cache.json
-Firebot/v5/logs/
-Firebot/v5/backups/
-Firebot/v5/clips/
-Firebot/v5/overlay.html
-Firebot/v5/overlay-resources/
-
 # OBS
 obs-studio/basic/profiles/*/service.json
 obs-studio/basic/profiles/*/service.json.bak
@@ -92,6 +80,3 @@ kitty/themes/noctalia.conf
 obs-studio/themes/matugen.obt
 tuios/themes/noctalia.json
 zed/themes/noctalia.json
-
-# Firebot runtime backup timestamp
-Firebot/v5/global-settings.json

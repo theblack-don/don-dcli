@@ -74,5 +74,8 @@
     { source = "dotfiles/herdr-app/layouts/terminals.json"; target = "~/.config/herdr-app/layouts/terminals.json"; }
     { source = "dotfiles/herdr-app/layouts/win98.json"; target = "~/.config/herdr-app/layouts/win98.json"; }
     { source = "dotfiles/herdr-app/layouts/win98.svg"; target = "~/.config/herdr-app/layouts/win98.svg"; }
+
+    # Umbriel: whole config dir mapped; noctalia.toml is generated theme colors.
+    { source = "dotfiles/umbriel"; target = "~/.config/umbriel"; }
   ];
 }

@@ -43,7 +43,8 @@
     # OBS: static profile files only. service.json, scenes, plugin_config,
     # logs and profiler data stay live.
     { source = "dotfiles/obs-studio/user.ini"; target = "~/.config/obs-studio/user.ini"; }
-    { source = "dotfiles/obs-studio/themes"; target = "~/.config/obs-studio/themes"; }
+    # themes/ only holds the matugen-generated matugen.obt (gitignored); absent on fresh checkouts.
+    # { source = "dotfiles/obs-studio/themes"; target = "~/.config/obs-studio/themes"; }
     { source = "dotfiles/obs-studio/basic/profiles/169/basic.ini"; target = "~/.config/obs-studio/basic/profiles/169/basic.ini"; }
     { source = "dotfiles/obs-studio/basic/profiles/169/streamEncoder.json"; target = "~/.config/obs-studio/basic/profiles/169/streamEncoder.json"; }
     { source = "dotfiles/obs-studio/basic/profiles/219/basic.ini"; target = "~/.config/obs-studio/basic/profiles/219/basic.ini"; }
@@ -54,7 +55,8 @@
     # keybind files are runtime state, like KDE state files, sessions and
     # output/EDID config.
     { source = "dotfiles/kineticwe/appearance.kwe"; target = "~/.config/kineticwe/appearance.kwe"; }
-    { source = "dotfiles/kineticwe/decoration.colors"; target = "~/.config/kineticwe/decoration.colors"; }
+    # decoration.colors is matugen-generated (gitignored); absent on fresh checkouts.
+    # { source = "dotfiles/kineticwe/decoration.colors"; target = "~/.config/kineticwe/decoration.colors"; }
     { source = "dotfiles/kineticwe/kinetic-settings.kwe"; target = "~/.config/kineticwe/kinetic-settings.kwe"; }
     { source = "dotfiles/kineticwe/rules.kwe"; target = "~/.config/kineticwe/rules.kwe"; }
     { source = "dotfiles/kineticwe/lsfg-vk/conf.toml"; target = "~/.config/kineticwe/lsfg-vk/conf.toml"; }

@@ -3,6 +3,6 @@
 {
   luciole = builtins.getFlake "github:noctalia-dev/luciole?ref=cachix";
   noctalia-greeter = builtins.getFlake "gitlab:theblackdon/noctalia-greeter-kwe?rev=b3e3bc0268fc5aaf346a250faac70570d15e3bef";
-  punktfunk = builtins.getFlake "git+file:///home/don/Projects/punktfunk?ref=feat/host-kineticwe";
+  punktfunk = builtins.getFlake "git+file:///home/don/Projects/punktfunk?ref=main";
   umbriel = builtins.getFlake "github:noctalia-dev/umbriel?ref=cachix";
 }

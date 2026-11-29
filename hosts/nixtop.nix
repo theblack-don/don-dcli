@@ -13,13 +13,18 @@ in
 
   enabled_modules = [
     "kineticwe-dev"
-    "flatpak"
+    # Flatpaks are declared per-host: dcli 0.2.10 does not apply host `exclude`
+    # to module packages, so the shared flatpak module would add OBS here.
     "nixnix-dots"
     "umbriel"
   ];
 
-  # OBS Studio is not needed on this machine (flatpak module still supplies Discord).
-  exclude = [ "com.obsproject.Studio" ];
+  # User-scope Flatpaks; flathub is configured as a user remote.
+  flatpak_packages = [
+    "com.discordapp.Discord"
+  ];
+  flatpak_scope = "user";
+  flatpak_remote = "flathub";
 
   # User apps via nix profile; dcli sync converges the profile to this list.
   nix_packages = [
@@ -221,7 +226,7 @@ in
     };
     punktfunk = {
       url = "git+file:///home/don/Projects/punktfunk";
-      ref = "feat/host-kineticwe";
+      ref = "main";
       nixos_module = true;
     };
     lgl-papercutter = {

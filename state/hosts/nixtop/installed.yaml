@@ -1,0 +1,72 @@
+# Auto-generated state file - tracks dcli-managed packages
+# Generated: 2026-11-29T22:21:47.504219439+00:00
+
+packages:
+  - name: ghostty
+    type: nix
+  - name: zed-editor
+    type: nix
+  - name: nix-output-monitor
+    type: nix
+  - name: vm-curator#default
+    type: nix
+  - name: opencode
+    type: nix
+  - name: lgl-scheduler-manager#default
+    type: nix
+  - name: noctalia
+    type: nix
+  - name: kineticwe#xdg-desktop-portal-kwe
+    type: nix
+  - name: lgl-papercutter#default
+    type: nix
+  - name: helix
+    type: nix
+  - name: tuios
+    type: nix
+  - name: helium#default
+    type: nix
+  - name: btop
+    type: nix
+  - name: path:/home/don/Projects/kwepaperpicker/nix#quickshell
+    type: nix
+  - name: mpvpaper
+    type: nix
+  - name: eza
+    type: nix
+  - name: lgl-text-editor#default
+    type: nix
+  - name: mpv
+    type: nix
+  - name: herdr-desktop
+    type: nix
+  - name: nixd
+    type: nix
+  - name: github:NixOS/nixpkgs/4bc82a230ef72f82a7c62ed32435e570b26bc76f#qutebrowser
+    type: nix
+  - name: fastfetch
+    type: nix
+  - name: com.discordapp.Discord
+    type: flatpak
+  - name: kitty
+    type: nix
+  - name: htop
+    type: nix
+  - name: nil
+    type: nix
+  - name: gh
+    type: nix
+  - name: lgl-emoji-picker#default
+    type: nix
+  - name: ffmpeg
+    type: nix
+  - name: zoxide
+    type: nix
+  - name: xdg-desktop-portal-umbriel
+    type: nix
+  - name: matugen
+    type: nix
+  - name: xdg-desktop-portal-gtk
+    type: nix
+  - name: chromium
+    type: nix

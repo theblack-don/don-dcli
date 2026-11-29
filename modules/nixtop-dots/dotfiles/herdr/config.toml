@@ -1,0 +1,35 @@
+onboarding = false
+
+[terminal]
+default_shell = "fish"
+
+[theme]
+name = "terminal"
+auto_switch = false
+
+[ui.toast]
+delivery = "herdr"
+
+[ui]
+show_agent_labels_on_pane_borders = false
+
+[theme.custom]
+accent = "#ffb4a5"
+panel_bg = "reset"
+sidebar_bg = "reset"
+active_row_bg = "#312826"
+selection_bg = "#3d3231"
+surface0 = "#312826"
+surface1 = "#3d3231"
+surface_dim = "#191110"
+overlay0 = "#a38c87"
+overlay1 = "#dbc1bc"
+text = "#f0dfdc"
+subtext0 = "#dbc1bc"
+mauve = "#ddbaeb"
+green = "#fab88c"
+yellow = "#e4bbd4"
+red = "#ffb4ab"
+blue = "#e2c37c"
+teal = "#c0cc9e"
+peach = "#ffdeab"

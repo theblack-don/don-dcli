@@ -60,5 +60,19 @@
     { source = "dotfiles/kineticwe/kinetic-settings.kwe"; target = "~/.config/kineticwe/kinetic-settings.kwe"; }
     { source = "dotfiles/kineticwe/rules.kwe"; target = "~/.config/kineticwe/rules.kwe"; }
     { source = "dotfiles/kineticwe/lsfg-vk/conf.toml"; target = "~/.config/kineticwe/lsfg-vk/conf.toml"; }
+
+    # Herdr: static config only. Logs, sockets, session state and snapshots,
+    # generated colours (noctalia-colors.toml, themes/noctalia.json) and
+    # layouts/.state stay live.
+    { source = "dotfiles/herdr/config.toml"; target = "~/.config/herdr/config.toml"; }
+    { source = "dotfiles/herdr-app/settings.json"; target = "~/.config/herdr-app/settings.json"; }
+    { source = "dotfiles/herdr-app/keys.json"; target = "~/.config/herdr-app/keys.json"; }
+    { source = "dotfiles/herdr-app/themes/atom-one-dark.json"; target = "~/.config/herdr-app/themes/atom-one-dark.json"; }
+    { source = "dotfiles/herdr-app/themes/win98.json"; target = "~/.config/herdr-app/themes/win98.json"; }
+    { source = "dotfiles/herdr-app/layouts/main.json"; target = "~/.config/herdr-app/layouts/main.json"; }
+    { source = "dotfiles/herdr-app/layouts/main-hx.json"; target = "~/.config/herdr-app/layouts/main-hx.json"; }
+    { source = "dotfiles/herdr-app/layouts/terminals.json"; target = "~/.config/herdr-app/layouts/terminals.json"; }
+    { source = "dotfiles/herdr-app/layouts/win98.json"; target = "~/.config/herdr-app/layouts/win98.json"; }
+    { source = "dotfiles/herdr-app/layouts/win98.svg"; target = "~/.config/herdr-app/layouts/win98.svg"; }
   ];
 }

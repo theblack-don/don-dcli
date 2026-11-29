@@ -15,7 +15,7 @@ in
     "kineticwe-dev"
     # Flatpaks are declared per-host: dcli 0.2.10 does not apply host `exclude`
     # to module packages, so the shared flatpak module would add OBS here.
-    "nixnix-dots"
+    "nixtop-dots"
     "umbriel"
   ];
 

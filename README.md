@@ -8,6 +8,7 @@ for the other machines.
 | Hostname | Machine | Config |
 |---|---|---|
 | `nixnix` | NixOS workstation, primary | `hosts/nixnix.nix` |
+| `nixtop` | NixOS workstation (NVIDIA) | `hosts/nixtop.nix` |
 | `fednix` | Fedora desktop (AMD) | `hosts/fednix.nix` |
 | `fednixgaming` | Fedora gaming desktop (NVIDIA) | `hosts/fednixgaming.nix` |
 | `piknix` | PikaOS (Debian/apt) on second NVMe | `hosts/piknix.nix` |
@@ -114,6 +115,8 @@ not the primary setup.
 - dcli owns `~/.local/bin/*` wrappers and
   `~/.local/share/applications/*.desktop` overrides. Change the Nix files
   instead; the generated files are replaced on every sync.
-- `nixnix` is AMD. NVIDIA driver protection is only enabled on `fednixgaming`.
+- `nixnix` is AMD and `nixtop` is NVIDIA; `nixtop`'s driver and hardware
+  config live in `/etc/nixos/hardware.nix`, which dcli does not manage. NVIDIA
+  driver protection is only enabled on `fednixgaming`.
 - `config_backups` is disabled on `nixnix` so ignored dotfile state and secrets
   are not pulled into a config archive.

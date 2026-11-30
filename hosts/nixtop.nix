@@ -50,7 +50,7 @@ in
     "opencode"
     "chromium"
     # Temporary pin: nixpkgs-unstable still marks qutebrowser insecure.
-    "github:NixOS/nixpkgs/4bc82a230ef72f82a7c62ed32435e570b26bc76f#qutebrowser"
+    # "github:NixOS/nixpkgs/4bc82a230ef72f82a7c62ed32435e570b26bc76f#qutebrowser"
     "helium#default"
     # Wrapper adds Qt Multimedia to quickshell; see ~/Projects/kwepaperpicker/nix/.
     "path:/home/don/Projects/kwepaperpicker/nix#quickshell"
@@ -59,7 +59,7 @@ in
     "lgl-papercutter#default"
     "lgl-emoji-picker#default"
     "lgl-scheduler-manager#default"
-    "lgl-text-editor#default"
+   # "lgl-text-editor#default"
     "ffmpeg"
   ];
 

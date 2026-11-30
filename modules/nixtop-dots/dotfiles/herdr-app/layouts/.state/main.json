@@ -3,8 +3,10 @@
     "panel": {
       "size": {
         "px": 471.0
-      },
-      "hidden": false
+      }
+    },
+    "panel-body": {
+      "active": "changes"
     }
   },
   "theme": {

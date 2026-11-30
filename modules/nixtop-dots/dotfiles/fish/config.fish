@@ -3,6 +3,9 @@ fish_add_path -g $HOME/.local/bin
 if status is-interactive
     # Commands to run in interactive sessions can go here
 
+    # Suppress fish's default "Welcome to fish" greeting.
+    set -g fish_greeting
+
     # Initialize zoxide
     if type -q zoxide
         zoxide init fish | source

@@ -13,7 +13,7 @@
 # Optional split configuration
 # https://docs.noctalia.dev/umbriel/configuration/#include
 [include]
-files = ["dp1-struts.toml"]
+# files = ["dp1-struts.toml"]
 
 [include.optional]
 files = ["noctalia.toml"]
@@ -24,7 +24,7 @@ files = ["noctalia.toml"]
 # https://docs.noctalia.dev/umbriel/configuration/#general
 #
 [general]
-autostart = ["noctalia"]
+autostart = ["noctalia", "kwepaperpicker"]
 # autostart = ["noctalia", "kitty"]
 # xwayland = false
 # Sharp X11 apps and games on scaled outputs; they see physical resolutions.
@@ -69,22 +69,22 @@ autostart = ["noctalia"]
 #
 # Keep six workspaces permanently available on each output; further workspaces
 # are created dynamically when needed and pruned when empty.
-[output.DP-1]
-position = [0, 16]
-focus_at_startup = true
-workspaces = "dynamic"
-min_workspaces = 6
+# [output.DP-1]
+# position = [0, 16]
+# focus_at_startup = true
+# workspaces = "dynamic"
+# min_workspaces = 6
 
-mode = "3440x1440@144"
-[output.HDMI-A-1]
-position = [3440, 0]
-workspaces = "dynamic"
-min_workspaces = 6
+# mode = "3440x1440@144"
+# [output.HDMI-A-1]
+# position = [3440, 0]
+# workspaces = "dynamic"
+# min_workspaces = 6
 
-[output.DP-2]
-position = [5360, 0]
-workspaces = "dynamic"
-min_workspaces = 6
+# [output.DP-2]
+# position = [5360, 0]
+# workspaces = "dynamic"
+# min_workspaces = 6
 
 # ==============================================================================
 # Appearance
@@ -170,6 +170,12 @@ radius = 3
 [input.keyboard]
 numlock_toggle = true
 
+# Cursor theme and size. Size matches XCURSOR_SIZE in fish. Umbriel also
+# announces this theme to X11 apps through XSETTINGS.
+[input.cursor]
+theme = "Bibata-Modern-Ice"
+size = 24
+
 # Focus can follow the pointer across tiled, floating, and pinned windows.
 #
 [input.focus]
@@ -218,7 +224,7 @@ follows_mouse_max_scroll = 0.0
 # Steam binding kept for reference; Super+S now starts the Punktfunk WINBLOWS stream.
 # "Super+S" = { action = "spawn /usr/bin/steam", repeat = false }
 "Super+S" = { action = "spawn /run/current-system/sw/bin/punktfunk launch WINBLOWS", repeat = false }
-"Super+D" = { action = "spawn equibop", repeat = false }
+"Super+D" = { action = "spawn flatpak run com.discordapp.Discord", repeat = false }
 "Super+B" = { action = "spawn helium --enable-features=VaapiVideoDecoder,PlatformHEVCDecoderSupport", repeat = false }
 "Super+O" = { action = "spawn /run/current-system/sw/bin/flatpak run --branch=stable --arch=x86_64 --command=obs com.obsproject.Studio", repeat = false }
 "Super+V" = { action = "spawn /home/don/.local/bin/veadotube-mini", repeat = false }
@@ -335,7 +341,7 @@ follows_mouse_max_scroll = 0.0
 [layout]
 # DP-1 overrides this to scrolling in dp1-struts.toml; the other outputs keep
 # regular recursive tiling.
-mode = "dwindle" # "scrolling", "dwindle", "master", or "stacking".
+mode = "scrolling" # "scrolling", "dwindle", "master", or "stacking".
 extent_presets = [0.5, 0.667, 1.0]
 
 # What a tiled window's own maximize button does: "column" fills the column,

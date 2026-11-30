@@ -206,6 +206,13 @@ in
       {
         programs.umbriel.enable = true;
       
+        # kineticwe-dev sets a global portal default of kde (common), which
+        # otherwise shadows the umbriel portal package's own config.
+        xdg.portal.config.umbriel = {
+          default = [ "umbriel" "gtk" ];
+          "org.freedesktop.impl.portal.FileChooser" = [ "gtk" ];
+        };
+      
         nix.settings = {
           extra-substituters = [ "https://umbriel.cachix.org" ];
           extra-trusted-public-keys = [

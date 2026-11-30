@@ -1,7 +1,7 @@
-last_updated: 2026-11-30T00:27:43.922739042Z
+last_updated: 2026-11-30T01:03:19.773216051Z
 completed_modules:
-- nixnix-dots
-- kineticwe-dev
-- flatpak
-- nixtop-dots
 - umbriel
+- kineticwe-dev
+- nixnix-dots
+- nixtop-dots
+- flatpak

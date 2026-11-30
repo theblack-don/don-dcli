@@ -220,7 +220,7 @@ follows_mouse_max_scroll = 0.0
 "Super+T" = { action = "spawn ghostty --gtk-single-instance=true", repeat = false }
 "Super+Z" = { action = "spawn /home/don/.local/bin/ghostty --title=TuiOS --class=com.tuios.TuiOS -e /home/don/.nix-profile/bin/tuios", repeat = false }
 # "Super+Z" = { action = "spawn /home/don/.local/zed.app/bin/zed", repeat = false }
-"Super+F" = { action = "spawn nemo", repeat = false }
+"Super+F" = { action = "spawn luciole", repeat = false }
 # Steam binding kept for reference; Super+S now starts the Punktfunk WINBLOWS stream.
 # "Super+S" = { action = "spawn /usr/bin/steam", repeat = false }
 "Super+S" = { action = "spawn /run/current-system/sw/bin/punktfunk launch WINBLOWS", repeat = false }

@@ -79,6 +79,7 @@
     { source = "dotfiles/herdr-app/layouts/.state"; target = "~/.config/herdr-app/layouts/.state"; }
     { source = "dotfiles/herdr-app/themes/noctalia.json"; target = "~/.config/herdr-app/themes/noctalia.json"; }
     { source = "dotfiles/herdr-app/mods/my-spaces"; target = "~/.config/herdr-app/mods/my-spaces"; }
+    { source = "dotfiles/herdr-app/mods/space-folders"; target = "~/.config/herdr-app/mods/space-folders"; }
     { source = "dotfiles/herdr-app/mods/my-files"; target = "~/.config/herdr-app/mods/my-files"; }
     { source = "dotfiles/herdr-app/mods/my-changes"; target = "~/.config/herdr-app/mods/my-changes"; }
     { source = "dotfiles/herdr-app/mods/my-menu"; target = "~/.config/herdr-app/mods/my-menu"; }

@@ -72,7 +72,6 @@ id_rsa*
 id_ed25519*
 
 # Noctalia/matugen generated theme colors (rewritten on wallpaper/palette change)
-fastfetch/config.jsonc
 fastfetch/themes/noctalia.jsonc
 ghostty/themes/noctalia
 kineticwe/decoration.colors

@@ -22,10 +22,11 @@
         programs.umbriel.enable = true;
 
         # kineticwe-dev sets a global portal default of kde (common), which
-        # otherwise shadows the umbriel portal package's own config.
+        # otherwise shadows the umbriel portal package's own config; route
+        # FileChooser through luciole with gtk as fallback.
         xdg.portal.config.umbriel = {
           default = [ "umbriel" "gtk" ];
-          "org.freedesktop.impl.portal.FileChooser" = [ "gtk" ];
+          "org.freedesktop.impl.portal.FileChooser" = [ "luciole" "gtk" ];
         };
 
         nix.settings = {

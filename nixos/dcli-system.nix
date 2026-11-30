@@ -15,7 +15,7 @@ in
     dcliInputs.noctalia-greeter.nixosModules.default
     dcliInputs.punktfunk.nixosModules.default
     dcliInputs.umbriel.nixosModules.default
-    # ── dcli module: nixtop ──
+    # ── dcli module: nixnix ──
     (
       { pkgs, ... }:
       let
@@ -69,6 +69,17 @@ in
       
         # Register Adwaita Sans/Mono with fontconfig (systemPackages alone is not scanned).
         fonts.packages = [ pkgs.adwaita-fonts ];
+      
+        # Punktfunk streaming host (Punktfunk + GameStream/Moonlight clients).
+        # Disabled: not in use, and the host build stalls every update. Uncomment to re-enable.
+        # services.punktfunk.host = {
+        #   enable = true;
+        #   users = [ "don" ];
+        #   gamestream = true;
+        #   openFirewall = true;
+        #   desktopSession = true;   # KDE/KineticWE desktop login
+        #   settings = { RUST_LOG = "info"; };
+        # };
       
         # Native Punktfunk client (replaces the Flatpak).
         services.punktfunk.client = {
@@ -205,14 +216,15 @@ in
       { ... }:
       {
         programs.umbriel.enable = true;
-      
+
         # kineticwe-dev sets a global portal default of kde (common), which
-        # otherwise shadows the umbriel portal package's own config.
+        # otherwise shadows the umbriel portal package's own config; route
+        # FileChooser through luciole with gtk as fallback.
         xdg.portal.config.umbriel = {
           default = [ "umbriel" "gtk" ];
-          "org.freedesktop.impl.portal.FileChooser" = [ "gtk" ];
+          "org.freedesktop.impl.portal.FileChooser" = [ "luciole" "gtk" ];
         };
-      
+
         nix.settings = {
           extra-substituters = [ "https://umbriel.cachix.org" ];
           extra-trusted-public-keys = [

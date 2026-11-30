@@ -61,9 +61,9 @@
     { source = "dotfiles/kineticwe/rules.kwe"; target = "~/.config/kineticwe/rules.kwe"; }
     { source = "dotfiles/kineticwe/lsfg-vk/conf.toml"; target = "~/.config/kineticwe/lsfg-vk/conf.toml"; }
 
-    # Herdr: static config only. Logs, sockets, session state and snapshots,
-    # generated colours (noctalia-colors.toml, themes/noctalia.json) and
-    # layouts/.state stay live.
+    # Herdr: static config and main-hx layout state/theme/mods. Logs, sockets,
+    # session state and snapshots, and generated colours
+    # (noctalia-colors.toml) stay live.
     { source = "dotfiles/herdr/config.toml"; target = "~/.config/herdr/config.toml"; }
     { source = "dotfiles/herdr-app/settings.json"; target = "~/.config/herdr-app/settings.json"; }
     { source = "dotfiles/herdr-app/keys.json"; target = "~/.config/herdr-app/keys.json"; }
@@ -74,6 +74,14 @@
     { source = "dotfiles/herdr-app/layouts/terminals.json"; target = "~/.config/herdr-app/layouts/terminals.json"; }
     { source = "dotfiles/herdr-app/layouts/win98.json"; target = "~/.config/herdr-app/layouts/win98.json"; }
     { source = "dotfiles/herdr-app/layouts/win98.svg"; target = "~/.config/herdr-app/layouts/win98.svg"; }
+
+    # Herdr main-hx layout: click/theme state, theme and custom mods.
+    { source = "dotfiles/herdr-app/layouts/.state"; target = "~/.config/herdr-app/layouts/.state"; }
+    { source = "dotfiles/herdr-app/themes/noctalia.json"; target = "~/.config/herdr-app/themes/noctalia.json"; }
+    { source = "dotfiles/herdr-app/mods/my-spaces"; target = "~/.config/herdr-app/mods/my-spaces"; }
+    { source = "dotfiles/herdr-app/mods/my-files"; target = "~/.config/herdr-app/mods/my-files"; }
+    { source = "dotfiles/herdr-app/mods/my-changes"; target = "~/.config/herdr-app/mods/my-changes"; }
+    { source = "dotfiles/herdr-app/mods/my-menu"; target = "~/.config/herdr-app/mods/my-menu"; }
 
     # Umbriel: whole config dir mapped; noctalia.toml is generated theme colors.
     { source = "dotfiles/umbriel"; target = "~/.config/umbriel"; }

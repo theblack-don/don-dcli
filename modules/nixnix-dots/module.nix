@@ -40,12 +40,11 @@
     # Nemo bookmarks only; preferences live in dconf.
     { source = "dotfiles/gtk-3.0/bookmarks"; target = "~/.config/gtk-3.0/bookmarks"; }
 
-    # OBS: static profile files only. service.json, scenes, plugin_config,
-    # logs and profiler data stay live.
-    { source = "dotfiles/obs-studio/user.ini"; target = "~/.config/obs-studio/user.ini"; }
+    # OBS: encoder JSONs and profile 219 only. user.ini, active profile 169,
+    # scenes, service.json, plugin_config, logs and profiler data are live
+    # state written by OBS.
     # themes/ only holds the matugen-generated matugen.obt (gitignored); absent on fresh checkouts.
     # { source = "dotfiles/obs-studio/themes"; target = "~/.config/obs-studio/themes"; }
-    { source = "dotfiles/obs-studio/basic/profiles/169/basic.ini"; target = "~/.config/obs-studio/basic/profiles/169/basic.ini"; }
     { source = "dotfiles/obs-studio/basic/profiles/169/streamEncoder.json"; target = "~/.config/obs-studio/basic/profiles/169/streamEncoder.json"; }
     { source = "dotfiles/obs-studio/basic/profiles/219/basic.ini"; target = "~/.config/obs-studio/basic/profiles/219/basic.ini"; }
     { source = "dotfiles/obs-studio/basic/profiles/219/streamEncoder.json"; target = "~/.config/obs-studio/basic/profiles/219/streamEncoder.json"; }

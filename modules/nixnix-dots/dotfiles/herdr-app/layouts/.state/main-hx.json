@@ -2,7 +2,7 @@
   "nodes": {
     "agents": {
       "size": {
-        "weight": 0.5562055
+        "weight": 0.7242687
       }
     },
     "panel": {
@@ -16,7 +16,7 @@
     },
     "spaces": {
       "size": {
-        "weight": 1.443794
+        "weight": 1.2757304
       }
     }
   },

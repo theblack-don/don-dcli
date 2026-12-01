@@ -487,7 +487,7 @@
               "action": {
                 "type": "run_command",
                 "params": {
-                  "command": "/home/don/.local/bin/firebot-event \"Viewer Arrived - smittty\""
+                  "command": "/home/don/.local/bin/sound-play smitty"
                 }
               }
             },
@@ -499,7 +499,7 @@
               "action": {
                 "type": "run_command",
                 "params": {
-                  "command": "/home/don/.local/bin/firebot-command keybinds"
+                  "command": "/home/don/.local/bin/sound-play keybinds"
                 }
               }
             },
@@ -511,7 +511,7 @@
               "action": {
                 "type": "run_command",
                 "params": {
-                  "command": "/home/don/.local/bin/firebot-event \"Viewer Arrived - thatboy\""
+                  "command": "/home/don/.local/bin/sound-play thatboy"
                 }
               }
             },
@@ -523,7 +523,7 @@
               "action": {
                 "type": "run_command",
                 "params": {
-                  "command": "/home/don/.local/bin/firebot-event \"Viewer Arrived KCB\""
+                  "command": "/home/don/.local/bin/sound-play kcb"
                 }
               }
             },
@@ -535,7 +535,7 @@
               "action": {
                 "type": "run_command",
                 "params": {
-                  "command": "/home/don/.local/bin/firebot-event \"Viewer Arrived - Dex\""
+                  "command": "/home/don/.local/bin/sound-play dex"
                 }
               }
             },
@@ -559,7 +559,7 @@
               "action": {
                 "type": "run_command",
                 "params": {
-                  "command": "/home/don/.local/bin/firebot-event \"Viewer Arrived - AverageTree\""
+                  "command": "/home/don/.local/bin/sound-play tree"
                 }
               }
             },
@@ -571,7 +571,7 @@
               "action": {
                 "type": "run_command",
                 "params": {
-                  "command": "/home/don/.local/bin/firebot-event \"Viewer Arrived - LGL\""
+                  "command": "/home/don/.local/bin/sound-play lgl"
                 }
               }
             },
@@ -583,7 +583,7 @@
               "action": {
                 "type": "run_command",
                 "params": {
-                  "command": "/home/don/.local/bin/firebot-event \"Viewer Arrived - finleyardov\""
+                  "command": "/home/don/.local/bin/sound-play finley"
                 }
               }
             },
@@ -595,7 +595,7 @@
               "action": {
                 "type": "run_command",
                 "params": {
-                  "command": "/home/don/.local/bin/firebot-event \"Viewer Arrived - d3fyant\""
+                  "command": "/home/don/.local/bin/sound-play defiant"
                 }
               }
             },
@@ -607,7 +607,7 @@
               "action": {
                 "type": "run_command",
                 "params": {
-                  "command": "/home/don/.local/bin/firebot-event \"Viewer Arrived - Tylor\""
+                  "command": "/home/don/.local/bin/sound-play tylor"
                 }
               }
             },
@@ -619,7 +619,7 @@
               "action": {
                 "type": "run_command",
                 "params": {
-                  "command": "/home/don/.local/bin/firebot-event \"Viewer Arrived - Yuki\""
+                  "command": "/home/don/.local/bin/sound-play yuki"
                 }
               }
             },
@@ -631,7 +631,7 @@
               "action": {
                 "type": "run_command",
                 "params": {
-                  "command": "/home/don/.local/bin/firebot-command zoom"
+                  "command": "/home/don/.local/bin/sound-play zoomboom"
                 }
               }
             },
@@ -643,7 +643,7 @@
               "action": {
                 "type": "run_command",
                 "params": {
-                  "command": "/home/don/.local/bin/firebot-command doneffect"
+                  "command": "/home/don/.local/bin/sound-play doneffect"
                 }
               }
             },
@@ -655,7 +655,7 @@
               "action": {
                 "type": "run_command",
                 "params": {
-                  "command": "/home/don/.local/bin/firebot-command kwin"
+                  "command": "/home/don/.local/bin/sound-play kwin"
                 }
               }
             }

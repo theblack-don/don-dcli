@@ -79,7 +79,3 @@ kitty/themes/noctalia.conf
 obs-studio/themes/matugen.obt
 tuios/themes/noctalia.json
 zed/themes/noctalia.json
-
-# Herdr mod type stubs (app-generated)
-herdr-app/mods/*/gpui-kit.d.ts
-herdr-app/mods/*/jsconfig.json

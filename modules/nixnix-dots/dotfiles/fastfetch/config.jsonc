@@ -3,8 +3,8 @@
   "logo": {
     "type": "builtin",
     "color": {
-      "1": "#ffb463",
-      "2": "#ffb463"
+      "1": "#a663cd",
+      "2": "#c563c5"
     },
     "padding": {
       "top": 1,
@@ -14,14 +14,14 @@
   "display": {
     "separator": "  ",
     "color": {
-      "keys": "#ffb4a6",
-      "title": "#ffb4a6"
+      "keys": "#a67fcd",
+      "title": "#c56dc5"
     },
     "percent": {
       "color": {
-        "green": "#fcbb48",
-        "yellow": "#ffb4a6",
-        "red": "#ffb4ab"
+        "green": "#c27099",
+        "yellow": "#bfa3db",
+        "red": "#fd4663"
       }
     }
   },

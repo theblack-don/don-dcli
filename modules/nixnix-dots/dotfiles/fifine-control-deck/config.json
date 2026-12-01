@@ -288,27 +288,23 @@
               }
             },
             "8": {
-              "label": "CatCam",
-              "icon": "lib:camera",
+              "label": "",
+              "icon": "",
               "bg_color": "#101020",
               "text_color": "#ffffff",
               "action": {
-                "type": "run_command",
-                "params": {
-                  "command": "/home/don/.local/bin/firebot-command catcam"
-                }
+                "type": "none",
+                "params": {}
               }
             },
             "9": {
-              "label": "HandCam",
-              "icon": "lib:camera",
+              "label": "",
+              "icon": "",
               "bg_color": "#101020",
               "text_color": "#ffffff",
               "action": {
-                "type": "run_command",
-                "params": {
-                  "command": "/home/don/.local/bin/firebot-command handcam"
-                }
+                "type": "none",
+                "params": {}
               }
             },
             "10": {
@@ -331,7 +327,7 @@
               "action": {
                 "type": "run_command",
                 "params": {
-                  "command": "/home/don/.local/bin/firebot-command startingsoon"
+                  "command": "/home/don/.local/bin/obs-toggle startingsoon"
                 }
               }
             },
@@ -343,20 +339,18 @@
               "action": {
                 "type": "run_command",
                 "params": {
-                  "command": "/home/don/.local/bin/firebot-command brb"
+                  "command": "/home/don/.local/bin/obs-toggle brb"
                 }
               }
             },
             "14": {
               "label": "",
-              "icon": "/home/don/BlackDon/OBS Assets/recordingbutton.png",
+              "icon": "",
               "bg_color": "#101020",
               "text_color": "#ffffff",
               "action": {
-                "type": "run_command",
-                "params": {
-                  "command": "/home/don/.local/bin/firebot-command rec"
-                }
+                "type": "none",
+                "params": {}
               }
             },
             "13": {
@@ -588,14 +582,14 @@
               }
             },
             "9": {
-              "label": "Defiant",
+              "label": "Crag",
               "icon": "/home/don/BlackDon/logos/Firebot-app-icon-optimized-17dd9cf9-c635-4f27-8326-1ffcef47a53a-4041994069.png",
               "bg_color": "#000000",
               "text_color": "#ffffff",
               "action": {
                 "type": "run_command",
                 "params": {
-                  "command": "/home/don/.local/bin/sound-play defiant"
+                  "command": "/home/don/.local/bin/sound-play crag"
                 }
               }
             },

@@ -82,6 +82,5 @@ tuios/themes/noctalia.json
 umbriel/noctalia.toml
 zed/themes/noctalia.json
 
-# Herdr mod type stubs (app-generated)
-herdr-app/mods/*/gpui-kit.d.ts
-herdr-app/mods/*/jsconfig.json
+# Herdr-app is app-owned; local copy kept untracked.
+herdr-app/

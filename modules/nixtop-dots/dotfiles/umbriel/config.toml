@@ -16,7 +16,7 @@
 # files = ["dp1-struts.toml"]
 
 [include.optional]
-files = ["noctalia.toml"]
+files = ["umbriel-settings.toml", "noctalia.toml"]
 
 # ==============================================================================
 # General
@@ -240,7 +240,7 @@ follows_mouse_max_scroll = 0.0
 "Super+Shift+X" = { action = "spawn ghostty --wait-after-command -e ki", repeat = false }
 "Super+Alt+F" = { action = "spawn ghostty --wait-after-command -e fastfetch", repeat = false }
 "Super+Alt+K" = { action = "spawn ghostty -e kx", repeat = false }
-"Super+Alt+D" = { action = "spawn ds4u", repeat = false }
+"Super+Alt+D" = { action = "spawn gyro4u", repeat = false }
 "Alt+Shift+W" = { action = "spawn kwepaperpicker toggle", repeat = false }
 "Ctrl+Alt+Shift+W" = { action = "spawn kwepaperpicker", repeat = false }
 "Super+Shift+S" = { action = "spawn noctalia msg screenshot-region", repeat = false }
@@ -267,7 +267,7 @@ follows_mouse_max_scroll = 0.0
 "Super+Shift+Space" = "layout-master-count-increase"
 "Ctrl+Space" = "workspace-set-layout toggle"
 "Alt+Space" = "window-cycle-primary-extent"
-"Super+H" = "window-focus-next"
+# "Super+H" = "window-focus-next"
 "Super+Q" = { action = "window-close", repeat = false }
 "Super+Ctrl+Escape" = { action = "window-kill", repeat = false }
 "Alt+F" = { action = "window-toggle-fullscreen", repeat = false }

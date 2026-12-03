@@ -64,27 +64,25 @@
               }
             },
             "10": {
-              "label": "Nocatalia",
-              "icon": "/home/don/BlackDon/logos/noct.png",
-              "bg_color": "#101020",
-              "text_color": "#ffffff",
-              "action": {
-                "type": "run_command",
-                "params": {
-                  "command": "noctalia-kwe"
-                }
-              }
-            },
-            "9": {
               "label": "",
-              "icon": "/home/don/BlackDon/logos/tela folders/purple.png",
+              "icon": "/home/don/BlackDon/logos/themes/mocha pink.png",
               "bg_color": "#101020",
               "text_color": "#ffffff",
               "action": {
                 "type": "goto_page",
                 "params": {
-                  "page": "5"
+                  "page": "6"
                 }
+              }
+            },
+            "9": {
+              "label": "",
+              "icon": "",
+              "bg_color": "#101020",
+              "text_color": "#ffffff",
+              "action": {
+                "type": "none",
+                "params": {}
               }
             },
             "3": {
@@ -101,6 +99,16 @@
             },
             "2": {
               "label": "",
+              "icon": "",
+              "bg_color": "#101020",
+              "text_color": "#ffffff",
+              "action": {
+                "type": "none",
+                "params": {}
+              }
+            },
+            "11": {
+              "label": "",
               "icon": "/home/don/BlackDon/logos/kineticwe_logo.png",
               "bg_color": "#000000",
               "text_color": "#ffffff",
@@ -108,18 +116,6 @@
                 "type": "launch_app",
                 "params": {
                   "command": "noctalia-msg msg kinetic-settings-open"
-                }
-              }
-            },
-            "11": {
-              "label": "",
-              "icon": "/home/don/BlackDon/logos/steam-icon-transparent-8-130334866.png",
-              "bg_color": "#000000",
-              "text_color": "#ffffff",
-              "action": {
-                "type": "launch_app",
-                "params": {
-                  "command": "/run/current-system/sw/bin/punktfunk launch WINBLOWS"
                 }
               }
             },
@@ -176,25 +172,23 @@
             },
             "8": {
               "label": "",
-              "icon": "/home/don/BlackDon/logos/themes/mocha pink.png",
+              "icon": "",
               "bg_color": "#101020",
               "text_color": "#ffffff",
               "action": {
-                "type": "goto_page",
-                "params": {
-                  "page": "6"
-                }
+                "type": "none",
+                "params": {}
               }
             },
             "12": {
               "label": "",
-              "icon": "/home/don/BlackDon/logos/Firebot-app-icon-optimized-17dd9cf9-c635-4f27-8326-1ffcef47a53a-4041994069.png",
+              "icon": "/home/don/BlackDon/logos/steam-icon-transparent-8-130334866.png",
               "bg_color": "#000000",
               "text_color": "#ffffff",
               "action": {
                 "type": "launch_app",
                 "params": {
-                  "command": "firebotv5"
+                  "command": "/run/current-system/sw/bin/punktfunk launch WINBLOWS"
                 }
               }
             }

@@ -81,6 +81,7 @@ obs-studio/themes/matugen.obt
 tuios/themes/noctalia.json
 umbriel/noctalia.toml
 zed/themes/noctalia.json
+opencode/themes/noctalia.json
 
 # Herdr-app is app-owned; local copy kept untracked.
 herdr-app/

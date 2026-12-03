@@ -1,0 +1,65 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "agents": {
+    "plan": {
+      "model": "opencode-go/kimi-k3.1-pro#high"
+    }
+  },
+  "experimental": {
+    "image_generate": {
+      "model": "opencode/gpt-6.2-sol#medium"
+    }
+  },
+  "permissions": [
+    { "action": "external_directory", "resource": "*", "effect": "ask" },
+    { "action": "shell", "resource": "*", "effect": "ask" },
+    { "action": "shell", "resource": "./build-rpm-dev.sh*", "effect": "deny" },
+    { "action": "shell", "resource": "./build-kinetic-noctalia.sh*", "effect": "deny" },
+    { "action": "shell", "resource": "make*", "effect": "deny" },
+    { "action": "shell", "resource": "cmake*", "effect": "deny" },
+    { "action": "shell", "resource": "ninja*", "effect": "deny" },
+    { "action": "shell", "resource": "cargo build*", "effect": "deny" },
+    { "action": "shell", "resource": "go build*", "effect": "deny" },
+    { "action": "shell", "resource": "dotnet build*", "effect": "deny" },
+    { "action": "shell", "resource": "mvn *", "effect": "deny" },
+    { "action": "shell", "resource": "gradle *", "effect": "deny" },
+    { "action": "shell", "resource": "tsc*", "effect": "deny" },
+    { "action": "shell", "resource": "nix build*", "effect": "deny" },
+    { "action": "shell", "resource": "nix-build*", "effect": "deny" },
+    { "action": "shell", "resource": "meson compile*", "effect": "deny" },
+    { "action": "shell", "resource": "npm run build*", "effect": "deny" },
+    { "action": "shell", "resource": "pnpm run build*", "effect": "deny" },
+    { "action": "shell", "resource": "pnpm build*", "effect": "deny" },
+    { "action": "shell", "resource": "yarn run build*", "effect": "deny" },
+    { "action": "shell", "resource": "yarn build*", "effect": "deny" },
+    { "action": "shell", "resource": "bun run build*", "effect": "deny" },
+    { "action": "shell", "resource": "bun build*", "effect": "deny" },
+    { "action": "shell", "resource": "gradlew build*", "effect": "deny" },
+    { "action": "shell", "resource": "./gradlew build*", "effect": "deny" },
+    { "action": "shell", "resource": "./mvnw *", "effect": "deny" },
+    { "action": "shell", "resource": "sudo *", "effect": "ask" },
+    { "action": "shell", "resource": "pacman -S*", "effect": "ask" },
+    { "action": "shell", "resource": "pacman -U*", "effect": "ask" },
+    { "action": "shell", "resource": "yay -S*", "effect": "ask" },
+    { "action": "shell", "resource": "paru -S*", "effect": "ask" },
+    { "action": "shell", "resource": "apt install*", "effect": "ask" },
+    { "action": "shell", "resource": "apt-get install*", "effect": "ask" },
+    { "action": "shell", "resource": "dnf install*", "effect": "ask" },
+    { "action": "shell", "resource": "yum install*", "effect": "ask" },
+    { "action": "shell", "resource": "zypper install*", "effect": "ask" },
+    { "action": "shell", "resource": "npm install -g*", "effect": "ask" },
+    { "action": "shell", "resource": "npm i -g*", "effect": "ask" },
+    { "action": "shell", "resource": "pnpm add -g*", "effect": "ask" },
+    { "action": "shell", "resource": "yarn global add*", "effect": "ask" },
+    { "action": "shell", "resource": "cargo install*", "effect": "ask" },
+    { "action": "shell", "resource": "makepkg*", "effect": "ask" },
+    { "action": "shell", "resource": "git commit*", "effect": "ask" },
+    { "action": "shell", "resource": "git push*", "effect": "ask" },
+    { "action": "shell", "resource": "git am*", "effect": "ask" },
+    { "action": "shell", "resource": "git rebase*", "effect": "ask" },
+    { "action": "shell", "resource": "git cherry-pick*", "effect": "ask" },
+    { "action": "shell", "resource": "git merge*", "effect": "ask" },
+    { "action": "shell", "resource": "git revert*", "effect": "ask" }
+  ]
+}

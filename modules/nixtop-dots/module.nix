@@ -72,5 +72,16 @@
 
     # Umbriel: whole config dir mapped; noctalia.toml is generated theme colors.
     { source = "dotfiles/umbriel"; target = "~/.config/umbriel"; }
+
+    # OpenCode: static config, agents and plugins. cli.json, service.json,
+    # node_modules and generated theme colors (themes/noctalia.json) stay live.
+    { source = "dotfiles/opencode/AGENTS.md"; target = "~/.config/opencode/AGENTS.md"; }
+    { source = "dotfiles/opencode/opencode.json"; target = "~/.config/opencode/opencode.json"; }
+    { source = "dotfiles/opencode/tui.json"; target = "~/.config/opencode/tui.json"; }
+    { source = "dotfiles/opencode/tui.jsonc"; target = "~/.config/opencode/tui.jsonc"; }
+    { source = "dotfiles/opencode/herdr-tui-session.js"; target = "~/.config/opencode/herdr-tui-session.js"; }
+    { source = "dotfiles/opencode/agents"; target = "~/.config/opencode/agents"; }
+    { source = "dotfiles/opencode/plugins"; target = "~/.config/opencode/plugins"; }
+    { source = "dotfiles/opencode/themes/matugen.json"; target = "~/.config/opencode/themes/matugen.json"; }
   ];
 }

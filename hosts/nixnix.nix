@@ -7,6 +7,7 @@ in
 {
   host = "nixnix";
   description = "NixOS workstation";
+  auto_prune = true;
 
   # Sequential runs the kineticwe-dev hook as the user, not via sudo.
   module_processing = "sequential";
@@ -35,8 +36,17 @@ in
     "nixd"
     "zoxide"
     "mpv"
+    "dcli-bootc"
+    "firebot"
+    "herdr"
+    "herdr-core"
+    "jq"
+    "kwelix"
+    "kwepaperpicker"
+    "minimal"
+    "umbriel-settings"
+    "gyro4u"
     "nix-output-monitor"
-    "tuios"
     "herdr-desktop"
     "xdg-desktop-portal-gtk"
     "opencode"

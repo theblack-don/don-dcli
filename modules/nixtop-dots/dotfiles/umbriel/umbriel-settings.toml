@@ -2,6 +2,17 @@
 # This file is a sparse override layer included from config.toml.
 # Delete it and remove the optional include to uninstall.
 
+[appearance.title_bar]
+height = 22
+mode = 'forced'
+
+[hot_corners.top_left]
+enabled = true
+
+[hot_corners.top_right]
+action = 'overview-open'
+enabled = true
+
 [input.touchpad]
 natural_scroll = true
 

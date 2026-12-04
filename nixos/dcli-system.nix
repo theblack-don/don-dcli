@@ -15,7 +15,7 @@ in
     dcliInputs.noctalia-greeter.nixosModules.default
     dcliInputs.punktfunk.nixosModules.default
     dcliInputs.umbriel.nixosModules.default
-    # ── dcli module: nixnix ──
+    # ── dcli module: nixtop ──
     (
       { pkgs, ... }:
       let
@@ -69,17 +69,6 @@ in
       
         # Register Adwaita Sans/Mono with fontconfig (systemPackages alone is not scanned).
         fonts.packages = [ pkgs.adwaita-fonts ];
-      
-        # Punktfunk streaming host (Punktfunk + GameStream/Moonlight clients).
-        # Disabled: not in use, and the host build stalls every update. Uncomment to re-enable.
-        # services.punktfunk.host = {
-        #   enable = true;
-        #   users = [ "don" ];
-        #   gamestream = true;
-        #   openFirewall = true;
-        #   desktopSession = true;   # KDE/KineticWE desktop login
-        #   settings = { RUST_LOG = "info"; };
-        # };
       
         # Native Punktfunk client (replaces the Flatpak).
         services.punktfunk.client = {
